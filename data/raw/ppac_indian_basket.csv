@@ -1,0 +1,19 @@
+period,frequency,usd_per_bbl,source
+2014-15,fiscal_year,84.16,PPAC via Rajya Sabha Unstarred Q.1667 (data.gov.in)
+2015-16,fiscal_year,46.17,PPAC via Rajya Sabha Unstarred Q.1667 (data.gov.in)
+2016-17,fiscal_year,47.56,PPAC via Rajya Sabha Unstarred Q.1667 (data.gov.in)
+2017-18,fiscal_year,56.43,PPAC via Rajya Sabha Unstarred Q.1667 (data.gov.in)
+2018-19,fiscal_year,69.88,PPAC via Rajya Sabha Unstarred Q.1667 (data.gov.in)
+2019-20,fiscal_year,60.47,PPAC via Rajya Sabha Unstarred Q.1667 (data.gov.in)
+2020-21,fiscal_year,44.82,PPAC via Rajya Sabha Unstarred Q.1667 (data.gov.in)
+2021-22,fiscal_year,79.18,PPAC via Rajya Sabha Unstarred Q.1667 (data.gov.in)
+2026-01,month,63.08,PPAC via dataful.in
+2026-02,month,69.01,PPAC via dataful.in
+2026-03,month,98.01,PPAC via dataful.in
+2026-04,month,114.48,"PPAC, International Prices of Crude Oil (Indian Basket)"
+2026-05,month,106.23,"PPAC, International Prices of Crude Oil (Indian Basket)"
+2026-06,month,83.22,"PPAC, International Prices of Crude Oil (Indian Basket)"
+2026-07,month,82.04,"PPAC, International Prices of Crude Oil (Indian Basket)"
+2026-08,month,90.19,"PPAC, International Prices of Crude Oil (Indian Basket)"
+2026-09,month,116.09,"PPAC, International Prices of Crude Oil (Indian Basket)"
+2026-10,month,119.91,"PPAC, International Prices of Crude Oil (Indian Basket)"

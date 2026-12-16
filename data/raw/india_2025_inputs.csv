@@ -1,0 +1,16 @@
+item,value,unit,source
+solar_capacity,140.0,GW,"MNRE / PIB, installed capacity end-2025 (approx.)"
+wind_capacity,54.0,GW,"MNRE / PIB, installed capacity end-2025 (approx.)"
+nuclear_capacity,8.8,GW,"NPCIL / DAE, installed capacity 2025"
+hydro_capacity,52.0,GW,"CEA, large hydro installed capacity 2025 (approx.)"
+road_oil_two_wheelers,0.55,mb/d,My estimate from PPAC petrol and diesel consumption
+road_oil_three_wheelers,0.05,mb/d,My estimate from PPAC petrol and diesel consumption
+road_oil_cars,0.55,mb/d,My estimate from PPAC petrol and diesel consumption
+road_oil_buses,0.25,mb/d,My estimate from PPAC petrol and diesel consumption
+road_oil_trucks,1.3,mb/d,My estimate from PPAC petrol and diesel consumption
+road_oil_total,2.7,mb/d,PPAC: road transport is about half of India's ~5.6 mb/d
+kwh_per_litre_two_wheelers,1.3,kWh/L,My calculation: 50 km/L petrol vs 25 Wh/km electric
+kwh_per_litre_three_wheelers,1.8,kWh/L,My calculation: km per litre x kWh per km
+kwh_per_litre_cars,2.3,kWh/L,My calculation: km per litre x kWh per km
+kwh_per_litre_buses,4.5,kWh/L,My calculation: km per litre x kWh per km
+kwh_per_litre_trucks,4.8,kWh/L,My calculation: 4 km/L diesel vs 1.2 kWh/km electric

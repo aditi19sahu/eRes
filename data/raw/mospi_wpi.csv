@@ -1,0 +1,574 @@
+base_year,year,month,major_group,group,index
+2011-12,2013,January,Wholesale Price Index,,108.0
+2011-12,2013,January,Fuel & power,,108.9
+2011-12,2013,January,Fuel & power,Mineral oils,112.3
+2011-12,2013,February,Wholesale Price Index,,108.4
+2011-12,2013,February,Fuel & power,,109.8
+2011-12,2013,February,Fuel & power,Mineral oils,115.4
+2011-12,2013,March,Wholesale Price Index,,108.6
+2011-12,2013,March,Fuel & power,,109.8
+2011-12,2013,March,Fuel & power,Mineral oils,116.3
+2011-12,2013,April,Wholesale Price Index,,108.6
+2011-12,2013,April,Fuel & power,,108.0
+2011-12,2013,April,Fuel & power,Mineral oils,112.2
+2011-12,2013,May,Wholesale Price Index,,108.6
+2011-12,2013,May,Fuel & power,,105.2
+2011-12,2013,May,Fuel & power,Mineral oils,107.6
+2011-12,2013,June,Wholesale Price Index,,110.1
+2011-12,2013,June,Fuel & power,,107.9
+2011-12,2013,June,Fuel & power,Mineral oils,111.4
+2011-12,2013,July,Wholesale Price Index,,111.2
+2011-12,2013,July,Fuel & power,,112.0
+2011-12,2013,July,Fuel & power,Mineral oils,117.8
+2011-12,2013,August,Wholesale Price Index,,112.9
+2011-12,2013,August,Fuel & power,,114.2
+2011-12,2013,August,Fuel & power,Mineral oils,121.0
+2011-12,2013,September,Wholesale Price Index,,114.3
+2011-12,2013,September,Fuel & power,,119.2
+2011-12,2013,September,Fuel & power,Mineral oils,128.8
+2011-12,2013,October,Wholesale Price Index,,114.6
+2011-12,2013,October,Fuel & power,,117.0
+2011-12,2013,October,Fuel & power,Mineral oils,125.6
+2011-12,2013,November,Wholesale Price Index,,114.3
+2011-12,2013,November,Fuel & power,,116.2
+2011-12,2013,November,Fuel & power,Mineral oils,124.4
+2011-12,2013,December,Wholesale Price Index,,113.4
+2011-12,2013,December,Fuel & power,,118.3
+2011-12,2013,December,Fuel & power,Mineral oils,126.7
+2011-12,2014,January,Wholesale Price Index,,113.6
+2011-12,2014,January,Fuel & power,,119.9
+2011-12,2014,January,Fuel & power,Mineral oils,128.9
+2011-12,2014,February,Wholesale Price Index,,113.6
+2011-12,2014,February,Fuel & power,,118.9
+2011-12,2014,February,Fuel & power,Mineral oils,127.3
+2011-12,2014,March,Wholesale Price Index,,114.3
+2011-12,2014,March,Fuel & power,,119.3
+2011-12,2014,March,Fuel & power,Mineral oils,127.7
+2011-12,2014,April,Wholesale Price Index,,114.1
+2011-12,2014,April,Fuel & power,,116.5
+2011-12,2014,April,Fuel & power,Mineral oils,123.2
+2011-12,2014,May,Wholesale Price Index,,114.8
+2011-12,2014,May,Fuel & power,,116.2
+2011-12,2014,May,Fuel & power,Mineral oils,124.0
+2011-12,2014,June,Wholesale Price Index,,115.2
+2011-12,2014,June,Fuel & power,,115.1
+2011-12,2014,June,Fuel & power,Mineral oils,122.4
+2011-12,2014,July,Wholesale Price Index,,116.7
+2011-12,2014,July,Fuel & power,,117.1
+2011-12,2014,July,Fuel & power,Mineral oils,125.4
+2011-12,2014,August,Wholesale Price Index,,117.2
+2011-12,2014,August,Fuel & power,,116.6
+2011-12,2014,August,Fuel & power,Mineral oils,123.4
+2011-12,2014,September,Wholesale Price Index,,116.4
+2011-12,2014,September,Fuel & power,,114.9
+2011-12,2014,September,Fuel & power,Mineral oils,120.9
+2011-12,2014,October,Wholesale Price Index,,115.6
+2011-12,2014,October,Fuel & power,,112.6
+2011-12,2014,October,Fuel & power,Mineral oils,117.4
+2011-12,2014,November,Wholesale Price Index,,114.1
+2011-12,2014,November,Fuel & power,,106.6
+2011-12,2014,November,Fuel & power,Mineral oils,106.7
+2011-12,2014,December,Wholesale Price Index,,112.1
+2011-12,2014,December,Fuel & power,,101.3
+2011-12,2014,December,Fuel & power,Mineral oils,97.2
+2011-12,2015,January,Wholesale Price Index,,110.8
+2011-12,2015,January,Fuel & power,,94.5
+2011-12,2015,January,Fuel & power,Mineral oils,85.5
+2011-12,2015,February,Wholesale Price Index,,109.6
+2011-12,2015,February,Fuel & power,,88.5
+2011-12,2015,February,Fuel & power,Mineral oils,76.1
+2011-12,2015,March,Wholesale Price Index,,109.9
+2011-12,2015,March,Fuel & power,,92.0
+2011-12,2015,March,Fuel & power,Mineral oils,82.1
+2011-12,2015,April,Wholesale Price Index,,110.2
+2011-12,2015,April,Fuel & power,,91.3
+2011-12,2015,April,Fuel & power,Mineral oils,80.8
+2011-12,2015,May,Wholesale Price Index,,111.4
+2011-12,2015,May,Fuel & power,,95.5
+2011-12,2015,May,Fuel & power,Mineral oils,88.4
+2011-12,2015,June,Wholesale Price Index,,111.8
+2011-12,2015,June,Fuel & power,,96.4
+2011-12,2015,June,Fuel & power,Mineral oils,89.9
+2011-12,2015,July,Wholesale Price Index,,111.1
+2011-12,2015,July,Fuel & power,,93.8
+2011-12,2015,July,Fuel & power,Mineral oils,85.4
+2011-12,2015,August,Wholesale Price Index,,110.0
+2011-12,2015,August,Fuel & power,,87.6
+2011-12,2015,August,Fuel & power,Mineral oils,75.7
+2011-12,2015,September,Wholesale Price Index,,109.9
+2011-12,2015,September,Fuel & power,,85.7
+2011-12,2015,September,Fuel & power,Mineral oils,72.2
+2011-12,2015,October,Wholesale Price Index,,110.1
+2011-12,2015,October,Fuel & power,,85.6
+2011-12,2015,October,Fuel & power,Mineral oils,73.3
+2011-12,2015,November,Wholesale Price Index,,109.9
+2011-12,2015,November,Fuel & power,,85.5
+2011-12,2015,November,Fuel & power,Mineral oils,72.6
+2011-12,2015,December,Wholesale Price Index,,109.4
+2011-12,2015,December,Fuel & power,,84.8
+2011-12,2015,December,Fuel & power,Mineral oils,71.3
+2011-12,2016,January,Wholesale Price Index,,108.0
+2011-12,2016,January,Fuel & power,,79.8
+2011-12,2016,January,Fuel & power,Mineral oils,62.6
+2011-12,2016,February,Wholesale Price Index,,107.1
+2011-12,2016,February,Fuel & power,,75.5
+2011-12,2016,February,Fuel & power,Mineral oils,56.4
+2011-12,2016,March,Wholesale Price Index,,107.7
+2011-12,2016,March,Fuel & power,,76.5
+2011-12,2016,March,Fuel & power,Mineral oils,58.2
+2011-12,2016,April,Wholesale Price Index,,109.0
+2011-12,2016,April,Fuel & power,,78.3
+2011-12,2016,April,Fuel & power,Mineral oils,61.9
+2011-12,2016,May,Wholesale Price Index,,110.4
+2011-12,2016,May,Fuel & power,,81.3
+2011-12,2016,May,Fuel & power,Mineral oils,66.5
+2011-12,2016,June,Wholesale Price Index,,111.7
+2011-12,2016,June,Fuel & power,,85.2
+2011-12,2016,June,Fuel & power,Mineral oils,72.5
+2011-12,2016,July,Wholesale Price Index,,111.8
+2011-12,2016,July,Fuel & power,,84.7
+2011-12,2016,July,Fuel & power,Mineral oils,71.8
+2011-12,2016,August,Wholesale Price Index,,111.2
+2011-12,2016,August,Fuel & power,,81.1
+2011-12,2016,August,Fuel & power,Mineral oils,65.7
+2011-12,2016,September,Wholesale Price Index,,111.4
+2011-12,2016,September,Fuel & power,,83.2
+2011-12,2016,September,Fuel & power,Mineral oils,68.9
+2011-12,2016,October,Wholesale Price Index,,111.5
+2011-12,2016,October,Fuel & power,,84.6
+2011-12,2016,October,Fuel & power,Mineral oils,71.2
+2011-12,2016,November,Wholesale Price Index,,111.9
+2011-12,2016,November,Fuel & power,,87.3
+2011-12,2016,November,Fuel & power,Mineral oils,74.8
+2011-12,2016,December,Wholesale Price Index,,111.7
+2011-12,2016,December,Fuel & power,,88.4
+2011-12,2016,December,Fuel & power,Mineral oils,76.6
+2011-12,2017,January,Wholesale Price Index,,112.6
+2011-12,2017,January,Fuel & power,,93.1
+2011-12,2017,January,Fuel & power,Mineral oils,81.9
+2011-12,2017,February,Wholesale Price Index,,113.0
+2011-12,2017,February,Fuel & power,,94.5
+2011-12,2017,February,Fuel & power,Mineral oils,83.8
+2011-12,2017,March,Wholesale Price Index,,113.2
+2011-12,2017,March,Fuel & power,,93.6
+2011-12,2017,March,Fuel & power,Mineral oils,83.9
+2011-12,2017,April,Wholesale Price Index,,113.2
+2011-12,2017,April,Fuel & power,,91.7
+2011-12,2017,April,Fuel & power,Mineral oils,80.3
+2011-12,2017,May,Wholesale Price Index,,112.9
+2011-12,2017,May,Fuel & power,,90.9
+2011-12,2017,May,Fuel & power,Mineral oils,79.1
+2011-12,2017,June,Wholesale Price Index,,112.7
+2011-12,2017,June,Fuel & power,,89.6
+2011-12,2017,June,Fuel & power,Mineral oils,77.3
+2011-12,2017,July,Wholesale Price Index,,113.9
+2011-12,2017,July,Fuel & power,,88.4
+2011-12,2017,July,Fuel & power,Mineral oils,75.3
+2011-12,2017,August,Wholesale Price Index,,114.8
+2011-12,2017,August,Fuel & power,,89.1
+2011-12,2017,August,Fuel & power,Mineral oils,77.0
+2011-12,2017,September,Wholesale Price Index,,114.9
+2011-12,2017,September,Fuel & power,,91.9
+2011-12,2017,September,Fuel & power,Mineral oils,79.6
+2011-12,2017,October,Wholesale Price Index,,115.6
+2011-12,2017,October,Fuel & power,,93.8
+2011-12,2017,October,Fuel & power,Mineral oils,82.4
+2011-12,2017,November,Wholesale Price Index,,116.4
+2011-12,2017,November,Fuel & power,,94.6
+2011-12,2017,November,Fuel & power,Mineral oils,85.2
+2011-12,2017,December,Wholesale Price Index,,115.7
+2011-12,2017,December,Fuel & power,,95.5
+2011-12,2017,December,Fuel & power,Mineral oils,87.0
+2011-12,2018,January,Wholesale Price Index,,116.0
+2011-12,2018,January,Fuel & power,,97.5
+2011-12,2018,January,Fuel & power,Mineral oils,88.3
+2011-12,2018,February,Wholesale Price Index,,116.1
+2011-12,2018,February,Fuel & power,,98.8
+2011-12,2018,February,Fuel & power,Mineral oils,89.8
+2011-12,2018,March,Wholesale Price Index,,116.3
+2011-12,2018,March,Fuel & power,,98.0
+2011-12,2018,March,Fuel & power,Mineral oils,88.5
+2011-12,2018,April,Wholesale Price Index,,117.3
+2011-12,2018,April,Fuel & power,,99.0
+2011-12,2018,April,Fuel & power,Mineral oils,90.2
+2011-12,2018,May,Wholesale Price Index,,118.3
+2011-12,2018,May,Fuel & power,,102.4
+2011-12,2018,May,Fuel & power,Mineral oils,93.6
+2011-12,2018,June,Wholesale Price Index,,119.1
+2011-12,2018,June,Fuel & power,,104.4
+2011-12,2018,June,Fuel & power,Mineral oils,97.3
+2011-12,2018,July,Wholesale Price Index,,119.9
+2011-12,2018,July,Fuel & power,,104.4
+2011-12,2018,July,Fuel & power,Mineral oils,97.5
+2011-12,2018,August,Wholesale Price Index,,120.1
+2011-12,2018,August,Fuel & power,,104.9
+2011-12,2018,August,Fuel & power,Mineral oils,98.3
+2011-12,2018,September,Wholesale Price Index,,120.9
+2011-12,2018,September,Fuel & power,,107.8
+2011-12,2018,September,Fuel & power,Mineral oils,101.9
+2011-12,2018,October,Wholesale Price Index,,122.0
+2011-12,2018,October,Fuel & power,,111.3
+2011-12,2018,October,Fuel & power,Mineral oils,107.6
+2011-12,2018,November,Wholesale Price Index,,121.6
+2011-12,2018,November,Fuel & power,,109.3
+2011-12,2018,November,Fuel & power,Mineral oils,105.5
+2011-12,2018,December,Wholesale Price Index,,119.7
+2011-12,2018,December,Fuel & power,,102.8
+2011-12,2018,December,Fuel & power,Mineral oils,94.2
+2011-12,2019,January,Wholesale Price Index,,119.2
+2011-12,2019,January,Fuel & power,,99.3
+2011-12,2019,January,Fuel & power,Mineral oils,88.4
+2011-12,2019,February,Wholesale Price Index,,119.5
+2011-12,2019,February,Fuel & power,,100.5
+2011-12,2019,February,Fuel & power,Mineral oils,91.4
+2011-12,2019,March,Wholesale Price Index,,119.9
+2011-12,2019,March,Fuel & power,,102.5
+2011-12,2019,March,Fuel & power,Mineral oils,95.0
+2011-12,2019,April,Wholesale Price Index,,121.1
+2011-12,2019,April,Fuel & power,,102.8
+2011-12,2019,April,Fuel & power,Mineral oils,95.4
+2011-12,2019,May,Wholesale Price Index,,121.6
+2011-12,2019,May,Fuel & power,,104.4
+2011-12,2019,May,Fuel & power,Mineral oils,96.8
+2011-12,2019,June,Wholesale Price Index,,121.5
+2011-12,2019,June,Fuel & power,,102.2
+2011-12,2019,June,Fuel & power,Mineral oils,94.0
+2011-12,2019,July,Wholesale Price Index,,121.3
+2011-12,2019,July,Fuel & power,,100.6
+2011-12,2019,July,Fuel & power,Mineral oils,91.4
+2011-12,2019,August,Wholesale Price Index,,121.5
+2011-12,2019,August,Fuel & power,,101.2
+2011-12,2019,August,Fuel & power,Mineral oils,91.4
+2011-12,2019,September,Wholesale Price Index,,121.3
+2011-12,2019,September,Fuel & power,,100.6
+2011-12,2019,September,Fuel & power,Mineral oils,90.5
+2011-12,2019,October,Wholesale Price Index,,122.0
+2011-12,2019,October,Fuel & power,,102.3
+2011-12,2019,October,Fuel & power,Mineral oils,92.8
+2011-12,2019,November,Wholesale Price Index,,122.3
+2011-12,2019,November,Fuel & power,,101.3
+2011-12,2019,November,Fuel & power,Mineral oils,91.1
+2011-12,2019,December,Wholesale Price Index,,123.0
+2011-12,2019,December,Fuel & power,,103.2
+2011-12,2019,December,Fuel & power,Mineral oils,91.3
+2011-12,2020,January,Wholesale Price Index,,123.4
+2011-12,2020,January,Fuel & power,,104.7
+2011-12,2020,January,Fuel & power,Mineral oils,93.8
+2011-12,2020,February,Wholesale Price Index,,122.2
+2011-12,2020,February,Fuel & power,,103.6
+2011-12,2020,February,Fuel & power,Mineral oils,92.4
+2011-12,2020,March,Wholesale Price Index,,120.4
+2011-12,2020,March,Fuel & power,,99.5
+2011-12,2020,March,Fuel & power,Mineral oils,86.7
+2011-12,2020,April,Wholesale Price Index,,119.2
+2011-12,2020,April,Fuel & power,,89.8
+2011-12,2020,April,Fuel & power,Mineral oils,70.6
+2011-12,2020,May,Wholesale Price Index,,117.5
+2011-12,2020,May,Fuel & power,,80.3
+2011-12,2020,May,Fuel & power,Mineral oils,58.4
+2011-12,2020,June,Wholesale Price Index,,119.3
+2011-12,2020,June,Fuel & power,,85.6
+2011-12,2020,June,Fuel & power,Mineral oils,68.6
+2011-12,2020,July,Wholesale Price Index,,121.0
+2011-12,2020,July,Fuel & power,,90.7
+2011-12,2020,July,Fuel & power,Mineral oils,77.1
+2011-12,2020,August,Wholesale Price Index,,122.0
+2011-12,2020,August,Fuel & power,,92.0
+2011-12,2020,August,Fuel & power,Mineral oils,78.4
+2011-12,2020,September,Wholesale Price Index,,122.9
+2011-12,2020,September,Fuel & power,,91.9
+2011-12,2020,September,Fuel & power,Mineral oils,77.5
+2011-12,2020,October,Wholesale Price Index,,123.6
+2011-12,2020,October,Fuel & power,,90.9
+2011-12,2020,October,Fuel & power,Mineral oils,75.8
+2011-12,2020,November,Wholesale Price Index,,125.1
+2011-12,2020,November,Fuel & power,,94.2
+2011-12,2020,November,Fuel & power,Mineral oils,76.6
+2011-12,2020,December,Wholesale Price Index,,125.4
+2011-12,2020,December,Fuel & power,,96.9
+2011-12,2020,December,Fuel & power,Mineral oils,81.1
+2011-12,2021,January,Wholesale Price Index,,126.5
+2011-12,2021,January,Fuel & power,,100.7
+2011-12,2021,January,Fuel & power,Mineral oils,87.4
+2011-12,2021,February,Wholesale Price Index,,128.1
+2011-12,2021,February,Fuel & power,,105.7
+2011-12,2021,February,Fuel & power,Mineral oils,95.3
+2011-12,2021,March,Wholesale Price Index,,129.9
+2011-12,2021,March,Fuel & power,,109.2
+2011-12,2021,March,Fuel & power,Mineral oils,103.7
+2011-12,2021,April,Wholesale Price Index,,132.0
+2011-12,2021,April,Fuel & power,,108.9
+2011-12,2021,April,Fuel & power,Mineral oils,103.1
+2011-12,2021,May,Wholesale Price Index,,132.9
+2011-12,2021,May,Fuel & power,,109.8
+2011-12,2021,May,Fuel & power,Mineral oils,106.9
+2011-12,2021,June,Wholesale Price Index,,133.7
+2011-12,2021,June,Fuel & power,,110.7
+2011-12,2021,June,Fuel & power,Mineral oils,111.0
+2011-12,2021,July,Wholesale Price Index,,135.0
+2011-12,2021,July,Fuel & power,,115.2
+2011-12,2021,July,Fuel & power,Mineral oils,118.5
+2011-12,2021,August,Wholesale Price Index,,136.2
+2011-12,2021,August,Fuel & power,,117.9
+2011-12,2021,August,Fuel & power,Mineral oils,119.7
+2011-12,2021,September,Wholesale Price Index,,137.4
+2011-12,2021,September,Fuel & power,,119.0
+2011-12,2021,September,Fuel & power,Mineral oils,117.6
+2011-12,2021,October,Wholesale Price Index,,140.7
+2011-12,2021,October,Fuel & power,,126.0
+2011-12,2021,October,Fuel & power,Mineral oils,128.9
+2011-12,2021,November,Wholesale Price Index,,143.7
+2011-12,2021,November,Fuel & power,,136.0
+2011-12,2021,November,Fuel & power,Mineral oils,139.3
+2011-12,2021,December,Wholesale Price Index,,143.3
+2011-12,2021,December,Fuel & power,,133.8
+2011-12,2021,December,Fuel & power,Mineral oils,134.0
+2011-12,2022,January,Wholesale Price Index,,143.8
+2011-12,2022,January,Fuel & power,,135.3
+2011-12,2022,January,Fuel & power,Mineral oils,136.5
+2011-12,2022,February,Wholesale Price Index,,145.3
+2011-12,2022,February,Fuel & power,,138.3
+2011-12,2022,February,Fuel & power,Mineral oils,142.9
+2011-12,2022,March,Wholesale Price Index,,148.9
+2011-12,2022,March,Fuel & power,,143.9
+2011-12,2022,March,Fuel & power,Mineral oils,155.7
+2011-12,2022,April,Wholesale Price Index,,152.3
+2011-12,2022,April,Fuel & power,,151.2
+2011-12,2022,April,Fuel & power,Mineral oils,167.9
+2011-12,2022,May,Wholesale Price Index,,155.0
+2011-12,2022,May,Fuel & power,,163.6
+2011-12,2022,May,Fuel & power,Mineral oils,186.7
+2011-12,2022,June,Wholesale Price Index,,155.4
+2011-12,2022,June,Fuel & power,,167.1
+2011-12,2022,June,Fuel & power,Mineral oils,189.8
+2011-12,2022,July,Wholesale Price Index,,154.0
+2011-12,2022,July,Fuel & power,,166.6
+2011-12,2022,July,Fuel & power,Mineral oils,188.9
+2011-12,2022,August,Wholesale Price Index,,153.2
+2011-12,2022,August,Fuel & power,,159.2
+2011-12,2022,August,Fuel & power,Mineral oils,174.6
+2011-12,2022,September,Wholesale Price Index,,151.9
+2011-12,2022,September,Fuel & power,,158.4
+2011-12,2022,September,Fuel & power,Mineral oils,171.7
+2011-12,2022,October,Wholesale Price Index,,152.9
+2011-12,2022,October,Fuel & power,,158.0
+2011-12,2022,October,Fuel & power,Mineral oils,166.4
+2011-12,2022,November,Wholesale Price Index,,152.5
+2011-12,2022,November,Fuel & power,,162.8
+2011-12,2022,November,Fuel & power,Mineral oils,172.4
+2011-12,2022,December,Wholesale Price Index,,150.5
+2011-12,2022,December,Fuel & power,,158.0
+2011-12,2022,December,Fuel & power,Mineral oils,164.4
+2011-12,2023,January,Wholesale Price Index,,150.7
+2011-12,2023,January,Fuel & power,,155.6
+2011-12,2023,January,Fuel & power,Mineral oils,160.9
+2011-12,2023,February,Wholesale Price Index,,150.9
+2011-12,2023,February,Fuel & power,,157.6
+2011-12,2023,February,Fuel & power,Mineral oils,165.5
+2011-12,2023,March,Wholesale Price Index,,151.0
+2011-12,2023,March,Fuel & power,,156.4
+2011-12,2023,March,Fuel & power,Mineral oils,165.2
+2011-12,2023,April,Wholesale Price Index,,151.1
+2011-12,2023,April,Fuel & power,,152.7
+2011-12,2023,April,Fuel & power,Mineral oils,159.6
+2011-12,2023,May,Wholesale Price Index,,149.4
+2011-12,2023,May,Fuel & power,,148.6
+2011-12,2023,May,Fuel & power,Mineral oils,156.4
+2011-12,2023,June,Wholesale Price Index,,148.9
+2011-12,2023,June,Fuel & power,,146.2
+2011-12,2023,June,Fuel & power,Mineral oils,152.8
+2011-12,2023,July,Wholesale Price Index,,152.1
+2011-12,2023,July,Fuel & power,,145.4
+2011-12,2023,July,Fuel & power,Mineral oils,151.8
+2011-12,2023,August,Wholesale Price Index,,152.5
+2011-12,2023,August,Fuel & power,,149.1
+2011-12,2023,August,Fuel & power,Mineral oils,157.6
+2011-12,2023,September,Wholesale Price Index,,151.8
+2011-12,2023,September,Fuel & power,,153.1
+2011-12,2023,September,Fuel & power,Mineral oils,163.7
+2011-12,2023,October,Wholesale Price Index,,152.5
+2011-12,2023,October,Fuel & power,,155.5
+2011-12,2023,October,Fuel & power,Mineral oils,165.6
+2011-12,2023,November,Wholesale Price Index,,153.1
+2011-12,2023,November,Fuel & power,,156.2
+2011-12,2023,November,Fuel & power,Mineral oils,162.5
+2011-12,2023,December,Wholesale Price Index,,151.8
+2011-12,2023,December,Fuel & power,,155.8
+2011-12,2023,December,Fuel & power,Mineral oils,160.0
+2011-12,2024,January,Wholesale Price Index,,151.2
+2011-12,2024,January,Fuel & power,,154.9
+2011-12,2024,January,Fuel & power,Mineral oils,159.1
+2011-12,2024,February,Wholesale Price Index,,151.2
+2011-12,2024,February,Fuel & power,,154.9
+2011-12,2024,February,Fuel & power,Mineral oils,159.2
+2011-12,2024,March,Wholesale Price Index,,151.4
+2011-12,2024,March,Fuel & power,,152.1
+2011-12,2024,March,Fuel & power,Mineral oils,159.4
+2011-12,2024,April,Wholesale Price Index,,152.9
+2011-12,2024,April,Fuel & power,,151.4
+2011-12,2024,April,Fuel & power,Mineral oils,159.5
+2011-12,2024,May,Wholesale Price Index,,153.5
+2011-12,2024,May,Fuel & power,,150.1
+2011-12,2024,May,Fuel & power,Mineral oils,159.5
+2011-12,2024,June,Wholesale Price Index,,154.0
+2011-12,2024,June,Fuel & power,,146.9
+2011-12,2024,June,Fuel & power,Mineral oils,155.7
+2011-12,2024,July,Wholesale Price Index,,155.3
+2011-12,2024,July,Fuel & power,,148.2
+2011-12,2024,July,Fuel & power,Mineral oils,157.4
+2011-12,2024,August,Wholesale Price Index,,154.4
+2011-12,2024,August,Fuel & power,,148.3
+2011-12,2024,August,Fuel & power,Mineral oils,156.9
+2011-12,2024,September,Wholesale Price Index,,154.7
+2011-12,2024,September,Fuel & power,,147.2
+2011-12,2024,September,Fuel & power,Mineral oils,154.3
+2011-12,2024,October,Wholesale Price Index,,156.7
+2011-12,2024,October,Fuel & power,,148.8
+2011-12,2024,October,Fuel & power,Mineral oils,153.0
+2011-12,2024,November,Wholesale Price Index,,156.4
+2011-12,2024,November,Fuel & power,,149.9
+2011-12,2024,November,Fuel & power,Mineral oils,154.0
+2011-12,2024,December,Wholesale Price Index,,155.7
+2011-12,2024,December,Fuel & power,,151.8
+2011-12,2024,December,Fuel & power,Mineral oils,153.9
+2011-12,2025,January,Wholesale Price Index,,155.0
+2011-12,2025,January,Fuel & power,,152.0
+2011-12,2025,January,Fuel & power,Mineral oils,155.0
+2011-12,2025,February,Wholesale Price Index,,154.9
+2011-12,2025,February,Fuel & power,,153.4
+2011-12,2025,February,Fuel & power,Mineral oils,157.9
+2011-12,2025,March,Wholesale Price Index,,154.8
+2011-12,2025,March,Fuel & power,,152.1
+2011-12,2025,March,Fuel & power,Mineral oils,156.9
+2011-12,2025,April,Wholesale Price Index,,154.2
+2011-12,2025,April,Fuel & power,,145.7
+2011-12,2025,April,Fuel & power,Mineral oils,150.6
+2011-12,2025,May,Wholesale Price Index,,153.7
+2011-12,2025,May,Fuel & power,,142.9
+2011-12,2025,May,Fuel & power,Mineral oils,146.6
+2011-12,2025,June,Wholesale Price Index,,153.7
+2011-12,2025,June,Fuel & power,,142.3
+2011-12,2025,June,Fuel & power,Mineral oils,146.7
+2011-12,2025,July,Wholesale Price Index,,154.4
+2011-12,2025,July,Fuel & power,,143.7
+2011-12,2025,July,Fuel & power,Mineral oils,149.7
+2011-12,2025,August,Wholesale Price Index,,155.2
+2011-12,2025,August,Fuel & power,,143.5
+2011-12,2025,August,Fuel & power,Mineral oils,149.5
+2011-12,2025,September,Wholesale Price Index,,155.0
+2011-12,2025,September,Fuel & power,,143.4
+2011-12,2025,September,Fuel & power,Mineral oils,148.7
+2011-12,2025,October,Wholesale Price Index,,155.1
+2011-12,2025,October,Fuel & power,,145.2
+2011-12,2025,October,Fuel & power,Mineral oils,149.7
+2011-12,2025,November,Wholesale Price Index,,156.2
+2011-12,2025,November,Fuel & power,,146.4
+2011-12,2025,November,Fuel & power,Mineral oils,148.7
+2011-12,2025,December,Wholesale Price Index,,157.2
+2011-12,2025,December,Fuel & power,,148.3
+2011-12,2025,December,Fuel & power,Mineral oils,148.8
+2022-23,2023,April,Wholesale Price Index,,99.0
+2022-23,2023,May,Wholesale Price Index,,98.6
+2022-23,2023,May,Fuel & power,Mineral oils,89.8
+2022-23,2023,June,Wholesale Price Index,,98.3
+2022-23,2023,June,Fuel & power,,90.5
+2022-23,2023,June,Fuel & power,Mineral oils,88.0
+2022-23,2023,July,Wholesale Price Index,,99.1
+2022-23,2023,July,Fuel & power,,90.6
+2022-23,2023,July,Fuel & power,Mineral oils,87.6
+2022-23,2023,August,Wholesale Price Index,,99.5
+2022-23,2023,August,Fuel & power,,91.8
+2022-23,2023,August,Fuel & power,Mineral oils,90.1
+2022-23,2023,September,Wholesale Price Index,,99.6
+2022-23,2023,September,Fuel & power,,94.2
+2022-23,2023,September,Fuel & power,Mineral oils,93.2
+2022-23,2023,October,Wholesale Price Index,,100.1
+2022-23,2023,October,Fuel & power,,95.2
+2022-23,2023,October,Fuel & power,Mineral oils,94.4
+2022-23,2023,November,Wholesale Price Index,,100.1
+2022-23,2023,November,Fuel & power,,94.2
+2022-23,2023,November,Fuel & power,Mineral oils,93.0
+2022-23,2023,December,Wholesale Price Index,,99.4
+2022-23,2023,December,Fuel & power,,93.5
+2022-23,2023,December,Fuel & power,Mineral oils,91.6
+2022-23,2024,January,Wholesale Price Index,,99.3
+2022-23,2024,February,Wholesale Price Index,,99.3
+2022-23,2024,March,Wholesale Price Index,,99.4
+2022-23,2024,April,Wholesale Price Index,,99.9
+2022-23,2024,May,Wholesale Price Index,,100.4
+2022-23,2024,May,Fuel & power,Mineral oils,90.7
+2022-23,2024,June,Wholesale Price Index,,100.7
+2022-23,2024,June,Fuel & power,,89.9
+2022-23,2024,June,Fuel & power,Mineral oils,88.5
+2022-23,2024,July,Wholesale Price Index,,101.0
+2022-23,2024,July,Fuel & power,,91.2
+2022-23,2024,July,Fuel & power,Mineral oils,89.4
+2022-23,2024,August,Wholesale Price Index,,100.8
+2022-23,2024,August,Fuel & power,,90.9
+2022-23,2024,August,Fuel & power,Mineral oils,89.2
+2022-23,2024,September,Wholesale Price Index,,101.2
+2022-23,2024,September,Fuel & power,,90.1
+2022-23,2024,September,Fuel & power,Mineral oils,87.9
+2022-23,2024,October,Wholesale Price Index,,102.1
+2022-23,2024,October,Fuel & power,,90.6
+2022-23,2024,October,Fuel & power,Mineral oils,87.1
+2022-23,2024,November,Wholesale Price Index,,102.1
+2022-23,2024,November,Fuel & power,,91.1
+2022-23,2024,November,Fuel & power,Mineral oils,87.6
+2022-23,2024,December,Wholesale Price Index,,101.6
+2022-23,2024,December,Fuel & power,,91.4
+2022-23,2024,December,Fuel & power,Mineral oils,87.7
+2022-23,2025,January,Wholesale Price Index,,101.1
+2022-23,2025,February,Wholesale Price Index,,100.9
+2022-23,2025,March,Wholesale Price Index,,100.6
+2022-23,2025,April,Wholesale Price Index,,100.5
+2022-23,2025,May,Wholesale Price Index,,100.2
+2022-23,2025,May,Fuel & power,Mineral oils,83.9
+2022-23,2025,June,Wholesale Price Index,,100.3
+2022-23,2025,June,Fuel & power,,87.2
+2022-23,2025,June,Fuel & power,Mineral oils,83.9
+2022-23,2025,July,Wholesale Price Index,,100.2
+2022-23,2025,July,Fuel & power,,87.8
+2022-23,2025,July,Fuel & power,Mineral oils,85.5
+2022-23,2025,August,Wholesale Price Index,,100.8
+2022-23,2025,August,Fuel & power,,88.1
+2022-23,2025,August,Fuel & power,Mineral oils,85.5
+2022-23,2025,September,Wholesale Price Index,,101.0
+2022-23,2025,September,Fuel & power,,87.8
+2022-23,2025,September,Fuel & power,Mineral oils,85.2
+2022-23,2025,October,Wholesale Price Index,,100.9
+2022-23,2025,October,Fuel & power,,87.1
+2022-23,2025,October,Fuel & power,Mineral oils,85.8
+2022-23,2025,November,Wholesale Price Index,,101.5
+2022-23,2025,November,Fuel & power,,88.4
+2022-23,2025,November,Fuel & power,Mineral oils,85.5
+2022-23,2025,December,Wholesale Price Index,,101.9
+2022-23,2025,December,Fuel & power,,89.0
+2022-23,2025,December,Fuel & power,Mineral oils,86.0
+2022-23,2026,January,Wholesale Price Index,,102.3
+2022-23,2026,January,Fuel & power,,88.0
+2022-23,2026,January,Fuel & power,Mineral oils,84.6
+2022-23,2026,February,Wholesale Price Index,,103.1
+2022-23,2026,February,Fuel & power,,89.0
+2022-23,2026,February,Fuel & power,Mineral oils,85.8
+2022-23,2026,March,Wholesale Price Index,,104.6
+2022-23,2026,March,Fuel & power,,93.5
+2022-23,2026,March,Fuel & power,Mineral oils,92.9
+2022-23,2026,April,Wholesale Price Index,,108.9
+2022-23,2026,April,Fuel & power,,111.0
+2022-23,2026,April,Fuel & power,Mineral oils,121.6
+2022-23,2026,May,Wholesale Price Index,,110.1
+2022-23,2026,May,Fuel & power,,113.4
+2022-23,2026,May,Fuel & power,Mineral oils,125.7
+2022-23,2026,June,Wholesale Price Index,,110.3
+2022-23,2026,June,Fuel & power,,110.9
+2022-23,2026,June,Fuel & power,Mineral oils,122.9
+2022-23,2026,July,Wholesale Price Index,,110.0
+2022-23,2026,July,Fuel & power,,105.2
+2022-23,2026,July,Fuel & power,Mineral oils,113.2
+2022-23,2026,August,Wholesale Price Index,,110.8
+2022-23,2026,August,Fuel & power,,108.3
+2022-23,2026,August,Fuel & power,Mineral oils,118.4
+2022-23,2026,September,Wholesale Price Index,,112.5
+2022-23,2026,September,Fuel & power,,110.5
+2022-23,2026,September,Fuel & power,Mineral oils,119.3

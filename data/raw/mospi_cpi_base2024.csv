@@ -1,0 +1,481 @@
+series,year,month,division,group,index
+Back,2013,January,CPI (General),,55.1
+Back,2013,February,CPI (General),,55.5
+Back,2013,March,CPI (General),,55.6
+Back,2013,April,CPI (General),,55.9
+Back,2013,May,CPI (General),,56.3
+Back,2013,June,CPI (General),,57.6
+Back,2013,July,CPI (General),,58.5
+Back,2013,August,CPI (General),,59.2
+Back,2013,September,CPI (General),,59.9
+Back,2013,October,CPI (General),,60.5
+Back,2013,November,CPI (General),,61.3
+Back,2013,December,CPI (General),,60.3
+Back,2014,January,CPI (General),,59.8
+Back,2014,February,CPI (General),,59.8
+Back,2014,March,CPI (General),,60.1
+Back,2014,April,CPI (General),,60.6
+Back,2014,May,CPI (General),,61.0
+Back,2014,June,CPI (General),,61.5
+Back,2014,July,CPI (General),,62.8
+Back,2014,August,CPI (General),,63.4
+Back,2014,September,CPI (General),,63.3
+Back,2014,October,CPI (General),,63.3
+Back,2014,November,CPI (General),,63.3
+Back,2014,December,CPI (General),,62.9
+Back,2015,January,CPI (General),,62.9
+Back,2015,February,CPI (General),,63.0
+Back,2015,March,CPI (General),,63.3
+Back,2015,April,CPI (General),,63.6
+Back,2015,May,CPI (General),,64.0
+Back,2015,June,CPI (General),,64.8
+Back,2015,July,CPI (General),,65.1
+Back,2015,August,CPI (General),,65.7
+Back,2015,September,CPI (General),,66.0
+Back,2015,October,CPI (General),,66.4
+Back,2015,November,CPI (General),,66.7
+Back,2015,December,CPI (General),,66.4
+Back,2016,January,CPI (General),,66.5
+Back,2016,February,CPI (General),,66.4
+Back,2016,March,CPI (General),,66.4
+Back,2016,April,CPI (General),,67.0
+Back,2016,May,CPI (General),,67.7
+Back,2016,June,CPI (General),,68.5
+Back,2016,July,CPI (General),,69.1
+Back,2016,August,CPI (General),,69.1
+Back,2016,September,CPI (General),,68.9
+Back,2016,October,CPI (General),,69.2
+Back,2016,November,CPI (General),,69.1
+Back,2016,December,CPI (General),,68.7
+Back,2017,January,CPI (General),,68.6
+Back,2017,February,CPI (General),,68.8
+Back,2017,March,CPI (General),,68.9
+Back,2017,April,CPI (General),,69.1
+Back,2017,May,CPI (General),,69.2
+Back,2017,June,CPI (General),,69.5
+Back,2017,July,CPI (General),,70.7
+Back,2017,August,CPI (General),,71.3
+Back,2017,September,CPI (General),,71.2
+Back,2017,October,CPI (General),,71.7
+Back,2017,November,CPI (General),,72.5
+Back,2017,December,CPI (General),,72.3
+Back,2018,January,CPI (General),,72.1
+Back,2018,February,CPI (General),,71.8
+Back,2018,March,CPI (General),,71.9
+Back,2018,April,CPI (General),,72.2
+Back,2018,May,CPI (General),,72.6
+Back,2018,June,CPI (General),,72.9
+Back,2018,July,CPI (General),,73.6
+Back,2018,August,CPI (General),,73.9
+Back,2018,September,CPI (General),,73.8
+Back,2018,October,CPI (General),,74.1
+Back,2018,November,CPI (General),,74.2
+Back,2018,December,CPI (General),,73.8
+Back,2019,January,CPI (General),,73.5
+Back,2019,February,CPI (General),,73.7
+Back,2019,March,CPI (General),,73.9
+Back,2019,April,CPI (General),,74.4
+Back,2019,May,CPI (General),,74.8
+Back,2019,June,CPI (General),,75.3
+Back,2019,July,CPI (General),,76.0
+Back,2019,August,CPI (General),,76.4
+Back,2019,September,CPI (General),,76.8
+Back,2019,October,CPI (General),,77.5
+Back,2019,November,CPI (General),,78.3
+Back,2019,December,CPI (General),,79.2
+Back,2020,January,CPI (General),,79.1
+Back,2020,February,CPI (General),,78.5
+Back,2020,March,CPI (General),,78.3
+Back,2020,April,CPI (General),,79.7
+Back,2020,May,CPI (General),,79.5
+Back,2020,June,CPI (General),,80.0
+Back,2020,July,CPI (General),,81.1
+Back,2020,August,CPI (General),,81.5
+Back,2020,September,CPI (General),,82.4
+Back,2020,October,CPI (General),,83.4
+Back,2020,November,CPI (General),,83.7
+Back,2020,December,CPI (General),,82.8
+Back,2021,January,CPI (General),,82.3
+Back,2021,February,CPI (General),,82.5
+Back,2021,March,CPI (General),,82.6
+Back,2021,April,CPI (General),,83.1
+Back,2021,May,CPI (General),,84.5
+Back,2021,June,CPI (General),,85.0
+Back,2021,July,CPI (General),,85.6
+Back,2021,August,CPI (General),,85.8
+Back,2021,September,CPI (General),,86.0
+Back,2021,October,CPI (General),,87.2
+Back,2021,November,CPI (General),,87.8
+Back,2021,December,CPI (General),,87.5
+Back,2022,January,CPI (General),,87.3
+Back,2022,February,CPI (General),,87.5
+Back,2022,March,CPI (General),,88.3
+Back,2022,April,CPI (General),,89.6
+Back,2022,May,CPI (General),,90.4
+Back,2022,June,CPI (General),,90.9
+Back,2022,July,CPI (General),,91.3
+Back,2022,August,CPI (General),,91.8
+Back,2022,September,CPI (General),,92.3
+Back,2022,October,CPI (General),,93.1
+Back,2022,November,CPI (General),,93.0
+Back,2022,December,CPI (General),,92.5
+Back,2023,January,CPI (General),,93.0
+Back,2023,February,CPI (General),,93.1
+Back,2023,March,CPI (General),,93.3
+Back,2023,April,CPI (General),,93.8
+Back,2023,May,CPI (General),,94.3
+Back,2023,June,CPI (General),,95.3
+Back,2023,July,CPI (General),,98.1
+Back,2023,August,CPI (General),,98.1
+Back,2023,September,CPI (General),,97.0
+Back,2023,October,CPI (General),,97.6
+Back,2023,November,CPI (General),,98.1
+Back,2023,December,CPI (General),,97.8
+Back,2024,January,CPI (General),,97.7
+Back,2024,February,CPI (General),,97.9
+Back,2024,March,CPI (General),,97.9
+Back,2024,April,CPI (General),,98.3
+Back,2024,May,CPI (General),,98.9
+Back,2024,June,CPI (General),,100.2
+Back,2024,July,CPI (General),,101.7
+Back,2024,August,CPI (General),,101.7
+Back,2024,September,CPI (General),,102.3
+Back,2024,October,CPI (General),,103.7
+Back,2024,November,CPI (General),,103.5
+Back,2024,December,CPI (General),,102.9
+Current,2025,January,CPI (General),,101.67
+Current,2025,February,CPI (General),,101.32
+Current,2025,March,CPI (General),,101.39
+Current,2025,April,CPI (General),,101.58
+Current,2025,May,CPI (General),,101.9
+Current,2025,June,CPI (General),,102.51
+Current,2025,July,CPI (General),,103.35
+Current,2025,August,CPI (General),,103.74
+Current,2025,September,CPI (General),,103.74
+Current,2025,October,CPI (General),,103.74
+Current,2025,November,CPI (General),,104.01
+Current,2025,December,CPI (General),,104.1
+Current,2026,January,CPI (General),,104.45
+Current,2026,February,CPI (General),,104.57
+Current,2026,March,CPI (General),,104.84
+Current,2026,April,CPI (General),,105.12
+Current,2026,May,CPI (General),,105.91
+Current,2026,June,CPI (General),,107.0
+Current,2026,July,CPI (General),,107.95
+Current,2026,August,CPI (General),,108.74
+Current,2026,September,CPI (General),,109.49
+Current,2025,January,Food and beverages,,101.87
+Current,2025,January,"Paan, tobacco and intoxicants",,101.51
+Current,2025,January,Clothing and footwear,,102.86
+Current,2025,January,"Housing, water, electricity, gas and other fuels",,100.48
+Current,2025,January,"Furnishings, household equipment and routine household maintenance",,101.5
+Current,2025,January,Health,,101.69
+Current,2025,January,Transport,,100.55
+Current,2025,January,Information and communication,,103.13
+Current,2025,January,"Recreation, sport and culture",,101.67
+Current,2025,January,Education services,,101.92
+Current,2025,January,Restaurants and accommodation services,,102.77
+Current,2025,January,"Personal care, social protection and miscellaneous goods and services",,103.03
+Current,2025,January,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",100.33
+Current,2025,January,Transport,Operation of personal transport equipment,99.92
+Current,2025,January,Transport,Passenger transport services,101.3
+Current,2025,February,Food and beverages,,100.5
+Current,2025,February,"Paan, tobacco and intoxicants",,101.85
+Current,2025,February,Clothing and footwear,,103.21
+Current,2025,February,"Housing, water, electricity, gas and other fuels",,100.56
+Current,2025,February,"Furnishings, household equipment and routine household maintenance",,101.68
+Current,2025,February,Health,,101.96
+Current,2025,February,Transport,,100.74
+Current,2025,February,Information and communication,,103.14
+Current,2025,February,"Recreation, sport and culture",,101.92
+Current,2025,February,Education services,,101.97
+Current,2025,February,Restaurants and accommodation services,,103.15
+Current,2025,February,"Personal care, social protection and miscellaneous goods and services",,104.01
+Current,2025,February,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",100.32
+Current,2025,February,Transport,Operation of personal transport equipment,99.94
+Current,2025,February,Transport,Passenger transport services,101.79
+Current,2025,March,Food and beverages,,100.4
+Current,2025,March,"Paan, tobacco and intoxicants",,102.02
+Current,2025,March,Clothing and footwear,,103.54
+Current,2025,March,"Housing, water, electricity, gas and other fuels",,100.71
+Current,2025,March,"Furnishings, household equipment and routine household maintenance",,101.9
+Current,2025,March,Health,,102.22
+Current,2025,March,Transport,,100.73
+Current,2025,March,Information and communication,,103.14
+Current,2025,March,"Recreation, sport and culture",,101.8
+Current,2025,March,Education services,,102.05
+Current,2025,March,Restaurants and accommodation services,,103.36
+Current,2025,March,"Personal care, social protection and miscellaneous goods and services",,104.62
+Current,2025,March,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",100.3
+Current,2025,March,Transport,Operation of personal transport equipment,99.95
+Current,2025,March,Transport,Passenger transport services,101.66
+Current,2025,April,Food and beverages,,100.33
+Current,2025,April,"Paan, tobacco and intoxicants",,102.36
+Current,2025,April,Clothing and footwear,,103.92
+Current,2025,April,"Housing, water, electricity, gas and other fuels",,101.11
+Current,2025,April,"Furnishings, household equipment and routine household maintenance",,102.13
+Current,2025,April,Health,,102.47
+Current,2025,April,Transport,,100.85
+Current,2025,April,Information and communication,,103.14
+Current,2025,April,"Recreation, sport and culture",,101.99
+Current,2025,April,Education services,,102.69
+Current,2025,April,Restaurants and accommodation services,,103.63
+Current,2025,April,"Personal care, social protection and miscellaneous goods and services",,105.4
+Current,2025,April,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",101.19
+Current,2025,April,Transport,Operation of personal transport equipment,99.96
+Current,2025,April,Transport,Passenger transport services,101.9
+Current,2025,May,Food and beverages,,100.69
+Current,2025,May,"Paan, tobacco and intoxicants",,102.77
+Current,2025,May,Clothing and footwear,,104.3
+Current,2025,May,"Housing, water, electricity, gas and other fuels",,101.35
+Current,2025,May,"Furnishings, household equipment and routine household maintenance",,102.35
+Current,2025,May,Health,,102.76
+Current,2025,May,Transport,,100.96
+Current,2025,May,Information and communication,,103.53
+Current,2025,May,"Recreation, sport and culture",,102.18
+Current,2025,May,Education services,,103.12
+Current,2025,May,Restaurants and accommodation services,,103.94
+Current,2025,May,"Personal care, social protection and miscellaneous goods and services",,105.96
+Current,2025,May,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",101.46
+Current,2025,May,Transport,Operation of personal transport equipment,99.98
+Current,2025,May,Transport,Passenger transport services,102.06
+Current,2025,June,Food and beverages,,101.83
+Current,2025,June,"Paan, tobacco and intoxicants",,102.97
+Current,2025,June,Clothing and footwear,,104.6
+Current,2025,June,"Housing, water, electricity, gas and other fuels",,101.52
+Current,2025,June,"Furnishings, household equipment and routine household maintenance",,102.55
+Current,2025,June,Health,,103.05
+Current,2025,June,Transport,,101.09
+Current,2025,June,Information and communication,,103.58
+Current,2025,June,"Recreation, sport and culture",,102.57
+Current,2025,June,Education services,,104.04
+Current,2025,June,Restaurants and accommodation services,,104.26
+Current,2025,June,"Personal care, social protection and miscellaneous goods and services",,106.84
+Current,2025,June,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",101.55
+Current,2025,June,Transport,Operation of personal transport equipment,100.02
+Current,2025,June,Transport,Passenger transport services,102.34
+Current,2025,July,Food and beverages,,103.67
+Current,2025,July,"Paan, tobacco and intoxicants",,103.24
+Current,2025,July,Clothing and footwear,,104.91
+Current,2025,July,"Housing, water, electricity, gas and other fuels",,101.65
+Current,2025,July,"Furnishings, household equipment and routine household maintenance",,102.74
+Current,2025,July,Health,,103.36
+Current,2025,July,Transport,,101.14
+Current,2025,July,Information and communication,,103.6
+Current,2025,July,"Recreation, sport and culture",,102.8
+Current,2025,July,Education services,,104.76
+Current,2025,July,Restaurants and accommodation services,,104.6
+Current,2025,July,"Personal care, social protection and miscellaneous goods and services",,107.61
+Current,2025,July,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",101.56
+Current,2025,July,Transport,Operation of personal transport equipment,100.04
+Current,2025,July,Transport,Passenger transport services,102.43
+Current,2025,August,Food and beverages,,104.46
+Current,2025,August,"Paan, tobacco and intoxicants",,103.57
+Current,2025,August,Clothing and footwear,,105.2
+Current,2025,August,"Housing, water, electricity, gas and other fuels",,101.51
+Current,2025,August,"Furnishings, household equipment and routine household maintenance",,102.89
+Current,2025,August,Health,,103.61
+Current,2025,August,Transport,,101.24
+Current,2025,August,Information and communication,,103.62
+Current,2025,August,"Recreation, sport and culture",,103.24
+Current,2025,August,Education services,,104.99
+Current,2025,August,Restaurants and accommodation services,,104.83
+Current,2025,August,"Personal care, social protection and miscellaneous goods and services",,108.46
+Current,2025,August,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",100.76
+Current,2025,August,Transport,Operation of personal transport equipment,100.05
+Current,2025,August,Transport,Passenger transport services,102.58
+Current,2025,September,Food and beverages,,104.11
+Current,2025,September,"Paan, tobacco and intoxicants",,103.74
+Current,2025,September,Clothing and footwear,,105.49
+Current,2025,September,"Housing, water, electricity, gas and other fuels",,101.62
+Current,2025,September,"Furnishings, household equipment and routine household maintenance",,102.95
+Current,2025,September,Health,,103.84
+Current,2025,September,Transport,,101.06
+Current,2025,September,Information and communication,,103.53
+Current,2025,September,"Recreation, sport and culture",,103.27
+Current,2025,September,Education services,,104.92
+Current,2025,September,Restaurants and accommodation services,,104.96
+Current,2025,September,"Personal care, social protection and miscellaneous goods and services",,110.2
+Current,2025,September,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",100.83
+Current,2025,September,Transport,Operation of personal transport equipment,100.06
+Current,2025,September,Transport,Passenger transport services,102.64
+Current,2025,October,Food and beverages,,103.94
+Current,2025,October,"Paan, tobacco and intoxicants",,103.83
+Current,2025,October,Clothing and footwear,,105.3
+Current,2025,October,"Housing, water, electricity, gas and other fuels",,101.72
+Current,2025,October,"Furnishings, household equipment and routine household maintenance",,102.67
+Current,2025,October,Health,,103.56
+Current,2025,October,Transport,,100.44
+Current,2025,October,Information and communication,,103.26
+Current,2025,October,"Recreation, sport and culture",,103.33
+Current,2025,October,Education services,,104.98
+Current,2025,October,Restaurants and accommodation services,,105.11
+Current,2025,October,"Personal care, social protection and miscellaneous goods and services",,113.03
+Current,2025,October,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",100.69
+Current,2025,October,Transport,Operation of personal transport equipment,100.04
+Current,2025,October,Transport,Passenger transport services,102.83
+Current,2025,November,Food and beverages,,104.42
+Current,2025,November,"Paan, tobacco and intoxicants",,103.98
+Current,2025,November,Clothing and footwear,,105.55
+Current,2025,November,"Housing, water, electricity, gas and other fuels",,101.78
+Current,2025,November,"Furnishings, household equipment and routine household maintenance",,102.74
+Current,2025,November,Health,,103.62
+Current,2025,November,Transport,,100.53
+Current,2025,November,Information and communication,,103.26
+Current,2025,November,"Recreation, sport and culture",,103.54
+Current,2025,November,Education services,,105.21
+Current,2025,November,Restaurants and accommodation services,,105.29
+Current,2025,November,"Personal care, social protection and miscellaneous goods and services",,113.7
+Current,2025,November,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",100.64
+Current,2025,November,Transport,Operation of personal transport equipment,100.03
+Current,2025,November,Transport,Passenger transport services,103.14
+Current,2025,December,Food and beverages,,104.07
+Current,2025,December,"Paan, tobacco and intoxicants",,104.11
+Current,2025,December,Clothing and footwear,,105.76
+Current,2025,December,"Housing, water, electricity, gas and other fuels",,101.89
+Current,2025,December,"Furnishings, household equipment and routine household maintenance",,102.83
+Current,2025,December,Health,,103.78
+Current,2025,December,Transport,,100.57
+Current,2025,December,Information and communication,,103.28
+Current,2025,December,"Recreation, sport and culture",,103.71
+Current,2025,December,Education services,,105.25
+Current,2025,December,Restaurants and accommodation services,,105.52
+Current,2025,December,"Personal care, social protection and miscellaneous goods and services",,116.53
+Current,2025,December,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",100.74
+Current,2025,December,Transport,Operation of personal transport equipment,100.04
+Current,2025,December,Transport,Passenger transport services,103.27
+Current,2026,January,Food and beverages,,104.03
+Current,2026,January,"Paan, tobacco and intoxicants",,104.42
+Current,2026,January,Clothing and footwear,,105.92
+Current,2026,January,"Housing, water, electricity, gas and other fuels",,101.95
+Current,2026,January,"Furnishings, household equipment and routine household maintenance",,102.97
+Current,2026,January,Health,,103.91
+Current,2026,January,Transport,,100.64
+Current,2026,January,Information and communication,,103.3
+Current,2026,January,"Recreation, sport and culture",,104.03
+Current,2026,January,Education services,,105.33
+Current,2026,January,Restaurants and accommodation services,,105.72
+Current,2026,January,"Personal care, social protection and miscellaneous goods and services",,122.67
+Current,2026,January,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",100.49
+Current,2026,January,Transport,Operation of personal transport equipment,100.04
+Current,2026,January,Transport,Passenger transport services,103.49
+Current,2026,February,Food and beverages,,103.87
+Current,2026,February,"Paan, tobacco and intoxicants",,105.42
+Current,2026,February,Clothing and footwear,,106.11
+Current,2026,February,"Housing, water, electricity, gas and other fuels",,102.08
+Current,2026,February,"Furnishings, household equipment and routine household maintenance",,103.06
+Current,2026,February,Health,,103.9
+Current,2026,February,Transport,,100.69
+Current,2026,February,Information and communication,,103.39
+Current,2026,February,"Recreation, sport and culture",,104.18
+Current,2026,February,Education services,,105.36
+Current,2026,February,Restaurants and accommodation services,,105.96
+Current,2026,February,"Personal care, social protection and miscellaneous goods and services",,124.45
+Current,2026,February,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",100.46
+Current,2026,February,Transport,Operation of personal transport equipment,100.04
+Current,2026,February,Transport,Passenger transport services,103.57
+Current,2026,March,Food and beverages,,104.12
+Current,2026,March,"Paan, tobacco and intoxicants",,106.34
+Current,2026,March,Clothing and footwear,,106.38
+Current,2026,March,"Housing, water, electricity, gas and other fuels",,102.68
+Current,2026,March,"Furnishings, household equipment and routine household maintenance",,103.32
+Current,2026,March,Health,,104.01
+Current,2026,March,Transport,,100.73
+Current,2026,March,Information and communication,,103.48
+Current,2026,March,"Recreation, sport and culture",,104.32
+Current,2026,March,Education services,,105.43
+Current,2026,March,Restaurants and accommodation services,,106.34
+Current,2026,March,"Personal care, social protection and miscellaneous goods and services",,124.11
+Current,2026,March,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",101.94
+Current,2026,March,Transport,Operation of personal transport equipment,100.05
+Current,2026,March,Transport,Passenger transport services,103.67
+Current,2026,April,Food and beverages,,104.35
+Current,2026,April,"Paan, tobacco and intoxicants",,107.24
+Current,2026,April,Clothing and footwear,,106.84
+Current,2026,April,"Housing, water, electricity, gas and other fuels",,102.84
+Current,2026,April,"Furnishings, household equipment and routine household maintenance",,103.78
+Current,2026,April,Health,,104.16
+Current,2026,April,Transport,,100.84
+Current,2026,April,Information and communication,,103.65
+Current,2026,April,"Recreation, sport and culture",,104.15
+Current,2026,April,Education services,,105.92
+Current,2026,April,Restaurants and accommodation services,,107.99
+Current,2026,April,"Personal care, social protection and miscellaneous goods and services",,124.02
+Current,2026,April,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",101.9
+Current,2026,April,Transport,Operation of personal transport equipment,100.08
+Current,2026,April,Transport,Passenger transport services,103.86
+Current,2026,May,Food and beverages,,105.26
+Current,2026,May,"Paan, tobacco and intoxicants",,107.74
+Current,2026,May,Clothing and footwear,,107.41
+Current,2026,May,"Housing, water, electricity, gas and other fuels",,103.1
+Current,2026,May,"Furnishings, household equipment and routine household maintenance",,104.29
+Current,2026,May,Health,,104.29
+Current,2026,May,Transport,,102.73
+Current,2026,May,Information and communication,,103.84
+Current,2026,May,"Recreation, sport and culture",,104.2
+Current,2026,May,Education services,,106.21
+Current,2026,May,Restaurants and accommodation services,,109.91
+Current,2026,May,"Personal care, social protection and miscellaneous goods and services",,125.53
+Current,2026,May,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",102.29
+Current,2026,May,Transport,Operation of personal transport equipment,103.04
+Current,2026,May,Transport,Passenger transport services,104.36
+Current,2026,June,Food and beverages,,106.98
+Current,2026,June,"Paan, tobacco and intoxicants",,107.93
+Current,2026,June,Clothing and footwear,,107.97
+Current,2026,June,"Housing, water, electricity, gas and other fuels",,103.54
+Current,2026,June,"Furnishings, household equipment and routine household maintenance",,104.8
+Current,2026,June,Health,,104.51
+Current,2026,June,Transport,,105.45
+Current,2026,June,Information and communication,,104.02
+Current,2026,June,"Recreation, sport and culture",,104.35
+Current,2026,June,Education services,,107.53
+Current,2026,June,Restaurants and accommodation services,,111.46
+Current,2026,June,"Personal care, social protection and miscellaneous goods and services",,124.7
+Current,2026,June,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",103.32
+Current,2026,June,Transport,Operation of personal transport equipment,107.37
+Current,2026,June,Transport,Passenger transport services,105.02
+Current,2026,July,Food and beverages,,109.11
+Current,2026,July,"Paan, tobacco and intoxicants",,108.18
+Current,2026,July,Clothing and footwear,,108.45
+Current,2026,July,"Housing, water, electricity, gas and other fuels",,103.84
+Current,2026,July,"Furnishings, household equipment and routine household maintenance",,105.21
+Current,2026,July,Health,,104.74
+Current,2026,July,Transport,,105.64
+Current,2026,July,Information and communication,,104.26
+Current,2026,July,"Recreation, sport and culture",,104.49
+Current,2026,July,Education services,,108.59
+Current,2026,July,Restaurants and accommodation services,,112.68
+Current,2026,July,"Personal care, social protection and miscellaneous goods and services",,123.51
+Current,2026,July,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",103.61
+Current,2026,July,Transport,Operation of personal transport equipment,107.41
+Current,2026,July,Transport,Passenger transport services,105.43
+Current,2026,August,Food and beverages,,110.39
+Current,2026,August,"Paan, tobacco and intoxicants",,108.41
+Current,2026,August,Clothing and footwear,,108.94
+Current,2026,August,"Housing, water, electricity, gas and other fuels",,104.16
+Current,2026,August,"Furnishings, household equipment and routine household maintenance",,105.65
+Current,2026,August,Health,,104.99
+Current,2026,August,Transport,,105.91
+Current,2026,August,Information and communication,,105.69
+Current,2026,August,"Recreation, sport and culture",,105.03
+Current,2026,August,Education services,,108.92
+Current,2026,August,Restaurants and accommodation services,,113.61
+Current,2026,August,"Personal care, social protection and miscellaneous goods and services",,124.9
+Current,2026,August,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",103.89
+Current,2026,August,Transport,Operation of personal transport equipment,107.46
+Current,2026,August,Transport,Passenger transport services,106.07
+Current,2026,September,Food and beverages,,111.77
+Current,2026,September,"Paan, tobacco and intoxicants",,108.72
+Current,2026,September,Clothing and footwear,,109.63
+Current,2026,September,"Housing, water, electricity, gas and other fuels",,104.41
+Current,2026,September,"Furnishings, household equipment and routine household maintenance",,106.15
+Current,2026,September,Health,,105.3
+Current,2026,September,Transport,,106.12
+Current,2026,September,Information and communication,,106.06
+Current,2026,September,"Recreation, sport and culture",,105.51
+Current,2026,September,Education services,,109.05
+Current,2026,September,Restaurants and accommodation services,,114.79
+Current,2026,September,"Personal care, social protection and miscellaneous goods and services",,125.35
+Current,2026,September,"Housing, water, electricity, gas and other fuels","Electricity, gas and other fuels",104.09
+Current,2026,September,Transport,Operation of personal transport equipment,107.52
+Current,2026,September,Transport,Passenger transport services,106.49
