@@ -1,7 +1,9 @@
 # eRes
 My research on Energy Resilience through Renewables, on how electrification and domestic clean power could reduce India’s exposure to oil shocks. It is a work in progress and under review, so its figures and conclusions may change.
 
-> **Status: work in progress · under review.** More analysis, data and detail are being added, and the figures and conclusions may change in later versions.
+> **Status: under review.** Core sections are complete. An extension of the problem statement may be added.
+
+**[Read my research](Energy_Resillience_through_Renewables.pdf)**
 
 ## The question
 
