@@ -3,7 +3,7 @@ My research on Energy Resilience through Renewables, on how electrification and 
 
 > **Status: under review.** Core sections are complete. An extension of the problem statement may be added.
 
-**[Read my research](Energy_Resillience_through_Renewables.pdf)**
+**[Read my research](Energy_Resilience_through_Renewables.pdf)**
 
 ## The question
 
